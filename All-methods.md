@@ -17,7 +17,7 @@
 > A method that creates a CSV file from the contents of the table.  
   
 > Example 1:
-> > Table1.save_to_csv("Table.csv")
+> > Table1.save_to_csv("Table.csv")  
 > Example 2:
 > > Table1.save_to_csv("Table")
 
@@ -27,6 +27,7 @@
   
 > Example 1:
 > > Table1.save_to_json("Table.csv")
+
 > Example 2:
 > > Table1.save_to_json("Table")
 
@@ -44,6 +45,7 @@
   
 > Example 1:
 > > Table1.add_field("Second Name")
+
 > Example 2:
 > > Table1.add_field("Score", 0)
 
@@ -77,6 +79,7 @@
   
 > Example 1:
 > > Table1.del_field("Second name")
+
 > Example 2:
 > > Table1.del_field("Second name","Name")
 
@@ -86,6 +89,7 @@
   
 > Example 1:
 > > Table1.del_record(2)
+
 > Example 2:
 > > Table1.del_record(2,3)
 
@@ -109,8 +113,10 @@
   
 > Example 1:
 > > TopScores = Table1.get_ordered_index("Score")
+
 > Example 2:
 > > Top10Scores = Table1.get_ordered_index("Score",10)
+
 > Example 3:
 > > Worst10Scores = Table1.get_ordered_index("Score",10,"asc")
 
@@ -121,6 +127,7 @@
   
 > Example 1:
 > > print(Table1.get_records(1))
+
 > Example 2:
 > > print(Table1.get_records(1,2,3))
 
