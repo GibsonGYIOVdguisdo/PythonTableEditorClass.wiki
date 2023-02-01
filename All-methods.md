@@ -50,13 +50,6 @@
 > > Table1.add_field("Score", 0)
 
 ***
-**# add_record([recordValues])**
-> A method that adds a record to the table.  
-  
-> Example 1:
-> > Table1.add_record(["James","2"])
-
-***
 **# edit_field_name(oldFieldName, newFieldName)**
 > A method that changes the field name.  
   
